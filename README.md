@@ -1,5 +1,8 @@
 # Anwendungsentwicklung mit SharePoint 2019 (On-Premise und Online)
 
+> ab 09.04.2025 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+
+
 ## Vergleich: SharePoint 2019 On-Premise vs. SharePoint Online
 
 | **Inhalte / Themen**                                                                   | **SharePoint 2019 On-Premise**          | **SharePoint Online**              |
