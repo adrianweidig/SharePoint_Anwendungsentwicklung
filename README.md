@@ -1,7 +1,12 @@
-# Anwendungsentwicklung mit SharePoint 2019 (On-Premise und Online)
+# SharePoint-Anwendungsentwicklung mit C# und SPFx
 
-> ab 09.04.2025 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+> **Pflegestatus** · Die Projektpflege ruht seit dem 09.04.2025.
 
+SharePoint 2019 und SharePoint Online im Vergleich. Deutschsprachige Beispiele mit C#, SharePoint-Add-ins und Webparts für das SharePoint Framework (SPFx).
+
+**English** · German course examples for SharePoint 2019 and SharePoint Online. Covers C# projects, add-ins and client-side web parts with SPFx.
+
+[C# und SharePoint](01_03CSharpSharePoint) · [SharePoint-Add-in](02_SharePoint2019_AddIn) · [SPFx-Projekt](04_Modern_SPFX/README.md) · [llms.txt](llms.txt)
 
 ## Vergleich: SharePoint 2019 On-Premise vs. SharePoint Online
 

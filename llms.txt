@@ -1,0 +1,19 @@
+# SharePoint-Anwendungsentwicklung mit C# und SPFx
+
+> SharePoint 2019 und SharePoint Online im Vergleich. Deutschsprachige Beispiele mit C#, SharePoint-Add-ins und Webparts für das SharePoint Framework (SPFx).
+
+German course examples for SharePoint 2019 and SharePoint Online. Covers C# projects, add-ins and client-side web parts with SPFx.
+
+Die Projektpflege ruht seit dem 09.04.2025.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/SharePoint_Anwendungsentwicklung/master/README.md)
+- [C# und SharePoint](https://github.com/adrianweidig/SharePoint_Anwendungsentwicklung/tree/master/01_03CSharpSharePoint)
+- [SharePoint-Add-in](https://github.com/adrianweidig/SharePoint_Anwendungsentwicklung/tree/master/02_SharePoint2019_AddIn)
+- [SPFx-Projekt](https://raw.githubusercontent.com/adrianweidig/SharePoint_Anwendungsentwicklung/master/04_Modern_SPFX/README.md)
+- [Webpart-Quellcode](https://github.com/adrianweidig/SharePoint_Anwendungsentwicklung/tree/master/04_Modern_SPFX/src)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/SharePoint_Anwendungsentwicklung/master/LICENSE)
